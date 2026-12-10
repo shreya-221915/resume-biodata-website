@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal Bio-data of Shreya - Computer Science Engineering Student.">
+  <title>Shreya | Bio-data</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/print.css" media="print">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="site-logo" href="index.html">
+        <span class="logo-mark" aria-hidden="true">S</span>
+        <span class="logo-text">Shreya</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary">
+        <button
+          class="menu-button"
+          type="button"
+          popovertarget="site-menu"
+          popovertargetaction="toggle"
+          aria-controls="site-menu"
+          aria-expanded="false"
+        >
+          <svg class="menu-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+          <span>Menu</span>
+        </button>
+
+        <ul id="site-menu" class="site-menu" popover="auto">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="resume.html">Resume</a></li>
+          <li><a href="biodata.html" aria-current="page">Bio-data</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="container page-main">
+    <div class="page-title-bar">
+      <div>
+        <p class="eyebrow">Personal Profile</p>
+        <h1>Bio-data</h1>
+        <p class="subtitle">Personal, contact, and educational details.</p>
+      </div>
+      <div class="page-actions no-print">
+        <button type="button" class="btn btn-primary" id="print-biodata-btn">
+          Print Bio-data
+        </button>
+      </div>
+    </div>
+
+    <section class="resume-section card">
+      <h2>Personal Information</h2>
+      <div class="table-responsive">
+        <table class="biodata-table">
+          <tbody>
+            <tr>
+              <th scope="row">Full Name</th>
+              <td>Shreya</td>
+            </tr>
+            <tr>
+              <th scope="row">Date of Birth</th>
+              <td>22 March 2007</td>
+            </tr>
+            <tr>
+              <th scope="row">Gender</th>
+              <td>Female</td>
+            </tr>
+            <tr>
+              <th scope="row">Address</th>
+              <td>
+                4/190, Balayyana Mane,<br>
+                Gujjadi, Udupi,<br>
+                Karnataka – 576247.
+              </td>
+            </tr>
+            <tr>
+              <th scope="row">Email</th>
+              <td>
+                <a href="mailto:shreyaannappasherugar@gmail.com" id="contact-email">shreyaannappasherugar@gmail.com</a>
+                <button type="button" class="btn-inline no-print" id="copy-email-btn">Copy</button>
+                <span class="copy-feedback" id="copy-feedback" role="status" aria-live="polite"></span>
+              </td>
+            </tr>
+            <tr>
+              <th scope="row">Mobile Number</th>
+              <td>8762282592</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <div class="two-col-grid">
+      <section class="resume-section card">
+        <h2>Languages Known</h2>
+        <ul class="tag-list">
+          <li>English</li>
+          <li>Kannada</li>
+          <li>Hindi</li>
+        </ul>
+      </section>
+
+      <section class="resume-section card">
+        <h2>Hobbies</h2>
+        <ul class="tag-list">
+          <li>Listening to music</li>
+          <li>Watching movies</li>
+          <li>Travelling</li>
+        </ul>
+      </section>
+    </div>
+
+    <section class="resume-section card">
+      <h2>Educational Details</h2>
+      <div class="table-responsive">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th scope="col">Qualification</th>
+              <th scope="col">Institution</th>
+              <th scope="col">Details</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Bachelor of Engineering</strong></td>
+              <td>Canara Engineering College</td>
+              <td>Computer Science and Engineering (3rd Year)</td>
+            </tr>
+            <tr>
+              <td><strong>Pre-University Education</strong></td>
+              <td>S.V PU College, Gangoli</td>
+              <td>91%</td>
+            </tr>
+            <tr>
+              <td><strong>SSLC / School Education</strong></td>
+              <td>SV English Medium School, Gangoli</td>
+              <td>92.8%</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="current-year">2026</span> Shreya. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="mailto:shreyaannappasherugar@gmail.com">shreyaannappasherugar@gmail.com</a>
+        <button type="button" class="back-to-top" id="back-to-top">Back to top &uarr;</button>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

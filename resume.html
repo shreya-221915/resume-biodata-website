@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Resume of Shreya - Computer Science Engineering Student.">
+  <title>Shreya | Resume</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/print.css" media="print">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="site-logo" href="index.html">
+        <span class="logo-mark" aria-hidden="true">S</span>
+        <span class="logo-text">Shreya</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary">
+        <button
+          class="menu-button"
+          type="button"
+          popovertarget="site-menu"
+          popovertargetaction="toggle"
+          aria-controls="site-menu"
+          aria-expanded="false"
+        >
+          <svg class="menu-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+          <span>Menu</span>
+        </button>
+
+        <ul id="site-menu" class="site-menu" popover="auto">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="resume.html" aria-current="page">Resume</a></li>
+          <li><a href="biodata.html">Bio-data</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="container page-main">
+    <div class="page-title-bar">
+      <div>
+        <p class="eyebrow">Resume</p>
+        <h1>Shreya</h1>
+        <p class="subtitle">
+          Computer Science Engineering Student &bull;
+          <a href="mailto:shreyaannappasherugar@gmail.com">shreyaannappasherugar@gmail.com</a> &bull;
+          8762282592
+        </p>
+      </div>
+      <div class="page-actions no-print">
+        <button type="button" class="btn btn-primary" id="print-resume-btn">
+          Print Resume
+        </button>
+      </div>
+    </div>
+
+    <section class="resume-section card">
+      <h2>Career Objective</h2>
+      <p>
+        To build a successful career in the software industry and continuously improve my technical skills.
+      </p>
+    </section>
+
+    <section class="resume-section card">
+      <h2>Education</h2>
+      <div class="table-responsive">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th scope="col">Qualification</th>
+              <th scope="col">Institution</th>
+              <th scope="col">Details</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Bachelor of Engineering</strong></td>
+              <td>Canara Engineering College</td>
+              <td>Branch: Computer Science and Engineering &bull; Current Status: 3rd Year</td>
+            </tr>
+            <tr>
+              <td><strong>Pre-University Education</strong></td>
+              <td>S.V PU College, Gangoli</td>
+              <td>Percentage: 91%</td>
+            </tr>
+            <tr>
+              <td><strong>SSLC / School Education</strong></td>
+              <td>SV English Medium School, Gangoli</td>
+              <td>Percentage: 92.8%</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="resume-section card">
+      <h2>Technical Skills</h2>
+      <div class="skills-badge-grid" aria-label="Technical Skills">
+        <div class="skill-pill">Python</div>
+        <div class="skill-pill">HTML</div>
+        <div class="skill-pill">CSS</div>
+        <div class="skill-pill">JavaScript</div>
+        <div class="skill-pill">SQL</div>
+      </div>
+    </section>
+
+    <section class="resume-section card">
+      <h2>Projects</h2>
+      <article class="project-block">
+        <div class="item-head">
+          <h3>AgriCycle – Agricultural Waste Exchange Platform</h3>
+          <span class="badge">Ongoing / Under Development</span>
+        </div>
+        <p>
+          An agricultural waste exchange platform designed to connect farmers and agricultural waste
+          generators with industries and other potential users.
+        </p>
+        <h4>Key Features</h4>
+        <ul class="bullet-list">
+          <li>Agricultural waste listing</li>
+          <li>Location-based matching</li>
+          <li>Geospatial distance calculation using the Haversine formula</li>
+          <li>Waste browsing and matching</li>
+          <li>Agricultural waste reuse and sustainability</li>
+        </ul>
+      </article>
+    </section>
+
+    <section class="resume-section card">
+      <h2>Internships</h2>
+      <div class="two-col-grid">
+        <article class="sub-card">
+          <h3>Thirnexx</h3>
+          <p class="muted">Web Development Internship</p>
+        </article>
+        <article class="sub-card">
+          <h3>InAmigos Foundation</h3>
+          <p class="muted">Data Analytics Internship</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="resume-section card">
+      <div class="section-bar">
+        <h2>Certifications &amp; Achievements</h2>
+        <div class="filter-group no-print" role="group" aria-label="Filter certifications and achievements">
+          <button type="button" class="filter-btn is-active" data-filter="all">All</button>
+          <button type="button" class="filter-btn" data-filter="certification">Certifications</button>
+          <button type="button" class="filter-btn" data-filter="hackathon">Hackathons</button>
+        </div>
+      </div>
+
+      <div class="cert-list">
+        <article class="cert-item" data-type="certification">
+          <div class="item-head">
+            <h3>NPTEL – Programming in Java</h3>
+            <span class="badge">Score: 96% &bull; Elite Certificate</span>
+          </div>
+          <p>
+            Completed a 12-week course conducted by IIT Kharagpur.
+          </p>
+          <p class="muted">Duration: July to October 2026</p>
+        </article>
+
+        <article class="cert-item" data-type="certification">
+          <div class="item-head">
+            <h3>IBM SkillsBuild Cybersecurity Bootcamp</h3>
+            <span class="badge">IBM SkillsBuild</span>
+          </div>
+          <p>
+            Completed an online 2-week cybersecurity bootcamp.
+          </p>
+          <p class="muted">Duration: 5 October 2026 to 19 October 2026</p>
+        </article>
+
+        <article class="cert-item" data-type="certification">
+          <div class="item-head">
+            <h3>MongoDB Courses</h3>
+            <span class="badge">MongoDB, Inc.</span>
+          </div>
+          <p>Completed four MongoDB courses by MongoDB, Inc.:</p>
+          <ul class="bullet-list">
+            <li>MongoDB Basics for Students – 14 July 2026</li>
+            <li>CRUD Operations – 20 August 2026</li>
+            <li>Building RAG Apps Using MongoDB – 20 August 2026</li>
+            <li>Building AI Agents with MongoDB – 20 August 2026</li>
+          </ul>
+        </article>
+
+        <article class="cert-item" data-type="hackathon">
+          <div class="item-head">
+            <h3>CEATHERION 2025 Hackathon</h3>
+            <span class="badge">24-Hour Hackathon</span>
+          </div>
+          <p>Participated in a 24-hour hackathon.</p>
+          <p class="muted">Dates: 22–23 November 2025</p>
+        </article>
+
+        <article class="cert-item" data-type="hackathon">
+          <div class="item-head">
+            <h3>Buildthon</h3>
+            <span class="badge">Canara Engineering College</span>
+          </div>
+          <p>Participated in Buildthon at Canara Engineering College.</p>
+          <p class="muted">Date: 17 September 2025</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="current-year">2026</span> Shreya. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="mailto:shreyaannappasherugar@gmail.com">shreyaannappasherugar@gmail.com</a>
+        <button type="button" class="back-to-top" id="back-to-top">Back to top &uarr;</button>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,54 @@
+@media print {
+  .site-header,
+  .site-footer,
+  .no-print,
+  .skip-link {
+    display: none !important;
+  }
+
+  body {
+    background-color: #ffffff !important;
+    color: #000000 !important;
+    font-size: 11pt;
+    line-height: 1.45;
+  }
+
+  .container {
+    max-width: 100%;
+    padding-inline: 0;
+  }
+
+  .page-main {
+    padding: 0;
+  }
+
+  .card {
+    box-shadow: none !important;
+    border: 1px solid #cbd5e1 !important;
+    background-color: #ffffff !important;
+    padding: 1rem;
+    margin-block-end: 0.9rem;
+    break-inside: avoid;
+  }
+
+  .page-title-bar {
+    margin-block-end: 1rem;
+    padding-block-end: 0.75rem;
+  }
+
+  a {
+    color: #000000 !important;
+    text-decoration: none;
+  }
+
+  .skill-pill,
+  .badge,
+  .sub-card,
+  .tag-list li,
+  .data-table thead th,
+  .biodata-table th {
+    background-color: #f8fafc !important;
+    color: #000000 !important;
+    border-color: #cbd5e1 !important;
+  }
+}
