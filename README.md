@@ -61,4 +61,4 @@ resume-biodata-website/
 
 ## Live Website URL
 
-- `https://<your-render-service-name>.onrender.com` *(Replace with your actual Render URL after deployment)*
+https://resume-biodata-website-k2ln.onrender.com/
